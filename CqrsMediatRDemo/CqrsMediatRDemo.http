@@ -1,0 +1,6 @@
+@CqrsMediatRDemo_HostAddress = http://localhost:5056
+
+GET {{CqrsMediatRDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
